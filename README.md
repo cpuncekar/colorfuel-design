@@ -1,10 +1,14 @@
 ### ColorFuel
 
-ColorFuel is a simple one-page color palette inspiration site made for designers, devs, or anyone who just wants some color ideas without overcomplicating things.
+ColorFuel is a simple, one-page color palette inspiration site built for designers, developers, and anyone looking for color inspiration without unnecessary complexity.
 
-The idea started while bouncing around concepts in ChatGPT — trying to build something useful for graphic designers. I mocked up a few early layout ideas in Photopea and then generated the base layout using [Bolt.new](https://bolt.new).  
+The project started as a brainstorming session with ChatGPT while exploring ideas for a tool that could be genuinely useful for designers. I created the initial layout concepts in Photopea before using Bolt.new to generate the foundation of the application.
 
-Full disclosure: I’m not a React developer — but I did go in and manually cleaned things up, added smooth scrolling, updated the header, fixed the logo scroll behavior, and tweaked spacing and styling to get it all working the way I wanted.
+Although React isn’t my primary framework, I worked directly in the codebase to refine and improve the project. I cleaned up the implementation, added smooth scrolling, redesigned the header, fixed the logo scroll behavior, and made numerous spacing, styling, and usability improvements to better match my original vision.
+
+This project was a great opportunity to combine UI/UX design, AI-assisted development, and front-end problem solving. It was a fun reminder that you don’t always need a large, complex application to build something useful.
+
+I’d love to hear your feedback or ideas for future improvements!
 
 ### Live Site  
 👉 [colorfuel-design.netlify.app](https://colorfuel-design.netlify.app)
